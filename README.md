@@ -6,7 +6,11 @@ An end-to-end retail pricing analysis using SQL, Python, regression, and multiva
 
 ## Research Poster
 
-![Mathematical Optimization of Retail Pricing](Mathematics_Poster_Final.png)
+![Mathematical Optimization of Retail Pricing](Capstone_Poster_Final.png)
+
+## Capstone Presentation
+
+[View the full capstone presentation (PDF)](Presentation_Capstone_Jan_Michalak.pdf)
 
 ## Project Overview
 
