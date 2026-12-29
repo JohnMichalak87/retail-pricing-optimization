@@ -4,6 +4,10 @@
 
 An end-to-end retail pricing analysis using SQL, Python, regression, and multivariable calculus to identify profit-maximizing prices for two competing products.
 
+## Research Poster
+
+![Mathematical Optimization of Retail Pricing](Mathematics_Poster_Final.png)
+
 ## Project Overview
 
 **Research question:** When two competing products affect each other's sales, how should a retailer price them?
