@@ -1,0 +1,30 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Source data and derived historical records
+data/*.csv
+data/*.zip
+data/*.db
+data/*.sqlite*
+wdid.csv
+upcdid.csv
+wdid.zip
+pricing_panel*.csv
+raw_data/
+*.zip
+*.sqlite
+*.sqlite3
+
+# Local system files
+.DS_Store
+Thumbs.db
+.vscode/
